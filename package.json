@@ -4,7 +4,8 @@
   "description": "This is a project for developing an E-Commerce-Platform [ApnaBazaar]",
   "main": "server.js",
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "node server.js",
+    "dev": "nodemon server.js"
   },
   "repository": {
     "type": "git",
